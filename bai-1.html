@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="vi" data-motion="cinematic">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 01 — Thao tác cơ bản với tệp tin và thư mục | Trịnh Bá Đức</title>
+  <meta name="description" content="Dựng một cây thư mục đủ dùng cho việc học nhạc và học phần, kèm bộ quy tắc đặt tên tệp để lần sau tìm lại được.">
+  <meta name="author" content="Trịnh Bá Đức">
+  <meta name="theme-color" content="#030f24">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bài 01 — Thao tác cơ bản với tệp tin và thư mục | Trịnh Bá Đức">
+  <meta property="og:description" content="Dựng một cây thư mục đủ dùng cho việc học nhạc và học phần, kèm bộ quy tắc đặt tên tệp để lần sau tìm lại được.">
+  <meta property="og:locale" content="vi_VN">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+  
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua phần đầu trang</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Trang chủ — Trịnh Bá Đức">
+      <span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span><span class="brand-name">Trịnh Bá Đức</span><span class="brand-id">2652070007 · K1 BDNCPT</span></span>
+    </a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <div class="nav-item"><a class="nav-link" href="index.html">Giới thiệu</a></div>
+      <div class="nav-item has-drop">
+        <a class="nav-link" href="du-an.html" aria-haspopup="true" aria-expanded="false" aria-current="page">Dự án <svg class="chev" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dropdown" role="menu" aria-label="Sáu bài tập">
+<a href="bai-1.html"><span>01</span><span>Thao tác với tệp tin và thư mục<small>Chương 1 · 0,5</small></span></a>
+<a href="bai-2.html"><span>02</span><span>Tìm kiếm và đánh giá thông tin<small>Chương 2 · 0,75</small></span></a>
+<a href="bai-3.html"><span>03</span><span>Viết Prompt hiệu quả<small>Chương 3 · 0,75</small></span></a>
+<a href="bai-4.html"><span>04</span><span>Công cụ hợp tác trực tuyến<small>Chương 4 · 0,5</small></span></a>
+<a href="bai-5.html"><span>05</span><span>AI tạo sinh hỗ trợ sáng tạo<small>Chương 5 · 1,0</small></span></a>
+<a href="bai-6.html"><span>06</span><span>Sử dụng AI có trách nhiệm<small>Chương 6 · 0,5</small></span></a>
+        </div>
+      </div>
+      <div class="nav-item"><a class="nav-link" href="tong-ket.html">Tổng kết</a></div>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <nav aria-label="Menu di động">
+    <a class="m-link" href="index.html">Giới thiệu</a>
+    <a class="m-link" href="du-an.html">Dự án <small>06 bài tập</small></a>
+    <div class="m-sub">
+      <a href="bai-1.html"><span>01</span>Thao tác với tệp tin và thư mục</a>
+      <a href="bai-2.html"><span>02</span>Tìm kiếm và đánh giá thông tin</a>
+      <a href="bai-3.html"><span>03</span>Viết Prompt hiệu quả</a>
+      <a href="bai-4.html"><span>04</span>Công cụ hợp tác trực tuyến</a>
+      <a href="bai-5.html"><span>05</span>AI tạo sinh hỗ trợ sáng tạo</a>
+      <a href="bai-6.html"><span>06</span>Sử dụng AI có trách nhiệm</a>
+    </div>
+    <a class="m-link" href="tong-ket.html">Tổng kết</a>
+  </nav>
+</div>
+<main id="main">
+<div class="progress-line" aria-hidden="true"></div>
+<section class="page-head page-head--photo">
+  <div class="head-bg"><img src="assets/img/rehearsal.webp" alt=""></div>
+  <span class="head-index" aria-hidden="true">01</span>
+  <div class="wrap">
+    <a class="crumb" href="du-an.html">← Dự án</a>
+    <div class="chap-line" data-head>
+      <span class="chapter">Chương 1 — Máy tính và các thiết bị ngoại vi</span>
+      <span class="pts-badge"><b>0,5</b> điểm</span>
+    </div>
+    <h1 data-head>Thao tác cơ bản với tệp tin và thư mục</h1>
+    <p class="sub" data-head>Dựng một cây thư mục đủ dùng cho việc học nhạc và học phần, kèm bộ quy tắc đặt tên tệp để lần sau tìm lại được.</p>
+  </div>
+</section>
+
+<article class="article">
+  <div class="wrap">
+    <section class="article-block">
+      <div class="side"><span class="step">01</span><h2>Mục tiêu bài tập</h2></div>
+      <div class="body">
+<p>Bài tập rèn các thao tác cơ bản với tệp tin và thư mục trên máy tính: tạo, đổi tên, sao chép, di chuyển, xóa và khôi phục. Quan trọng hơn là kỹ năng sắp xếp dữ liệu theo một cấu trúc nhất quán để việc học tập, luyện tập và biểu diễn sau này không tốn thời gian tìm lại.</p>
+<ul class="bullets">
+  <li>Thực hiện thành thạo các thao tác tệp/thư mục bằng File Explorer và phím tắt.</li>
+  <li>Thiết kế cấu trúc thư mục tối ưu cho một sinh viên ngành biểu diễn âm nhạc.</li>
+  <li>Đặt ra và áp dụng bộ quy tắc đặt tên tệp thống nhất.</li>
+</ul>
+      </div>
+    </section>
+    <section class="article-block">
+      <div class="side"><span class="step">02</span><h2>Tóm tắt quá trình thực hiện</h2></div>
+      <div class="body">
+<div class="tools"><span class="tool"><b>File Explorer</b> · Windows 11</span><span class="tool">Phím tắt hệ thống</span><span class="tool">Recycle Bin</span></div>
+<h3>Các bước thực hiện</h3>
+<ol class="steps">
+  <li><strong>Tạo thư mục gốc</strong> <code>D:\Duc_CNSoAI</code> và các thư mục con theo nhóm việc, đánh số để giữ thứ tự hiển thị.</li>
+  <li><strong>Tạo tệp</strong> thử nghiệm trong từng thư mục (ghi chú, bản nhạc mẫu, ảnh chụp) để thực hành các thao tác.</li>
+  <li><strong>Đổi tên tệp</strong> theo bộ quy tắc đặt tên đã chọn; so sánh trước và sau.</li>
+  <li><strong>Sao chép</strong> bằng Ctrl+C / Ctrl+V và <strong>di chuyển</strong> bằng Ctrl+X / Ctrl+V, kiểm tra lại đường dẫn sau khi dán.</li>
+  <li><strong>Xóa</strong> (Delete) và <strong>khôi phục</strong> từ Recycle Bin; thử Ctrl+Z khi xóa nhầm.</li>
+  <li><strong>Chụp màn hình</strong> cây thư mục hoàn chỉnh và lưu vào thư mục <code>04_Portfolio</code>.</li>
+</ol>
+<p><strong>AI đã dùng và mục đích:</strong> Bài này không dùng AI. Mình tự thực hiện toàn bộ thao tác và tự thiết kế cấu trúc thư mục dựa trên nhu cầu thực tế của mình.</p>
+<h3>Khó khăn và cách giải quyết</h3>
+<div class="diff">
+  <div class="diff-item"><div class="q">Nhầm giữa sao chép và di chuyển</div><div class="a">Kiểm tra lại vị trí tệp sau mỗi lần dán; dùng Ctrl+C khi muốn giữ bản gốc, Ctrl+X khi muốn dời hẳn.</div></div>
+  <div class="diff-item"><div class="q">Tên tệp có dấu tiếng Việt, khoảng trắng gây lỗi khi tải lên nền tảng trực tuyến</div><div class="a">Đổi thói quen đặt tên: không dấu, dùng gạch dưới, thêm ngày theo dạng YYYY-MM-DD.</div></div>
+  <div class="diff-item"><div class="q">Xóa nhầm tệp</div><div class="a">Biết khôi phục từ Recycle Bin; về sau bật thêm kiểm tra trước khi xóa hàng loạt.</div></div>
+</div>
+      </div>
+    </section>
+    <section class="article-block">
+      <div class="side"><span class="step">03</span><h2>Sản phẩm cuối cùng</h2></div>
+      <div class="body">
+<div class="product">
+  <h3>Cấu trúc thư mục tối ưu</h3>
+  <pre class="tree">D:\Duc_CNSoAI\
+├── 01_Hoc_Tap\
+│   ├── 01_HK1\                  (giáo trình, đề cương, lịch học)
+│   ├── 02_CNSoAI\               (bài tập 1–6 học phần này)
+│   └── 03_GiaoTrinh\
+├── 02_Am_Nhac\
+│   ├── 01_Ban_Nhac\
+│   ├── 02_Tap_Trong\
+│   └── 03_Thu_Am\
+├── 03_Bieu_Dien\
+│   ├── 2026-12-18_HICxPOD\
+│   └── 2026-11-20_LiveBand\
+├── 04_Portfolio\
+│   ├── 00_Nhap\
+│   ├── 01_Anh\
+│   ├── 02_SanPham\
+│   └── 03_XuatBan\
+└── 05_Tai_Lieu_Tham_Khao\</pre>
+
+  <h3>Quy tắc đặt tên tệp</h3>
+  <div class="table-wrap"><table class="data">
+    <thead><tr><th>Quy tắc</th><th>Ví dụ đúng</th></tr></thead>
+    <tbody>
+      <tr><td>Không dấu tiếng Việt, không khoảng trắng giữa các từ</td><td><code>dan_y_thuyet_trinh.docx</code></td></tr>
+      <tr><td>Có ngày theo dạng YYYY-MM-DD (ngày trước, tên sau)</td><td><code>2026-12-18_De_cuong_INF2501.pdf</code></td></tr>
+      <tr><td>Đánh số thứ tự 01, 02… khi nội dung có trình tự</td><td><code>01_Kiemtra_danh_gia.docx</code></td></tr>
+      <tr><td>Gắn phiên bản khi sửa nhiều lần</td><td><code>BaoCao_v1.docx</code> → <code>BaoCao_v2.docx</code></td></tr>
+      <tr><td>Mỗi việc một thư mục riêng; không để tệp lạc ở Desktop</td><td><code>02_Am_Nhac\Tap_Trong\</code></td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="product-row">
+    <div class="placeholder-shot"><span class="ph-label">Ảnh chụp</span><span class="ph-title">Cây thư mục trong File Explorer</span><p>Chụp cửa sổ File Explorer đang mở D:\Duc_CNSoAI, thấy rõ các thư mục đã đánh số.</p></div>
+    <div class="placeholder-shot"><span class="ph-label">Ảnh chụp</span><span class="ph-title">Thao tác đổi tên / tệp trước–sau</span><p>Chụp một tệp trước và sau khi đổi tên theo đúng quy tắc.</p></div>
+  </div>
+</div>
+      </div>
+    </section>
+  </div>
+</article>
+
+<nav class="exnav" aria-label="Điều hướng giữa các bài">
+  <div class="wrap">
+    <div class="exnav-grid">
+      <a class="all" href="du-an.html"><span class="nav-kicker">← Quay lại</span><span class="nav-title">Trang Dự án — danh mục sáu bài tập</span></a>
+      <a href="bai-2.html"><span class="nav-kicker">Bài tiếp theo →</span><span class="nav-title">02 · Tìm kiếm và đánh giá thông tin</span></a>
+    </div>
+  </div>
+</nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-name">Trịnh Bá Đức</div>
+        <p class="footer-idline"><b>MSV 2652070007</b> · Lớp <b>K1 BDNCPT</b> · Chuyên ngành Biểu diễn nhạc cụ phương Tây</p>
+        <p class="footer-course">Học phần: Nhập môn Công nghệ số và ứng dụng Trí tuệ nhân tạo (INF2501) · GV: Vũ Việt Hoàng</p>
+        <p class="footer-course">Trường Đại học Sư phạm Nghệ thuật Trung ương — Khoa Giáo dục Đại cương</p>
+      </div>
+      <div class="footer-col">
+        <h4>Trang</h4>
+        <a href="index.html">Giới thiệu</a>
+        <a href="du-an.html">Dự án</a>
+        <a href="tong-ket.html">Tổng kết</a>
+      </div>
+      <div class="footer-col">
+        <h4>Sáu bài tập</h4>
+        <a href="bai-1.html">01 · Thao tác với tệp tin và thư mục</a>
+        <a href="bai-2.html">02 · Tìm kiếm và đánh giá thông tin</a>
+        <a href="bai-3.html">03 · Viết Prompt hiệu quả</a>
+        <a href="bai-4.html">04 · Công cụ hợp tác trực tuyến</a>
+        <a href="bai-5.html">05 · AI tạo sinh hỗ trợ sáng tạo</a>
+        <a href="bai-6.html">06 · Sử dụng AI có trách nhiệm</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span><span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Portfolio học phần INF2501 · <span data-year>2026</span></span>
+      <span>Trịnh Bá Đức · 2652070007 · K1 BDNCPT</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

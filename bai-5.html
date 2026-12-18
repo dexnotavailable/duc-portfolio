@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="vi" data-motion="cinematic">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 05 — Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung | Trịnh Bá Đức</title>
+  <meta name="description" content="Thực nghiệm SazMate — SightSinging: dùng máy tính và AI hỗ trợ luyện xướng âm, biến quá trình tập thành một bài thực nghiệm số.">
+  <meta name="author" content="Trịnh Bá Đức">
+  <meta name="theme-color" content="#030f24">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bài 05 — Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung | Trịnh Bá Đức">
+  <meta property="og:description" content="Thực nghiệm SazMate — SightSinging: dùng máy tính và AI hỗ trợ luyện xướng âm, biến quá trình tập thành một bài thực nghiệm số.">
+  <meta property="og:locale" content="vi_VN">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+  
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua phần đầu trang</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Trang chủ — Trịnh Bá Đức">
+      <span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span><span class="brand-name">Trịnh Bá Đức</span><span class="brand-id">2652070007 · K1 BDNCPT</span></span>
+    </a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <div class="nav-item"><a class="nav-link" href="index.html">Giới thiệu</a></div>
+      <div class="nav-item has-drop">
+        <a class="nav-link" href="du-an.html" aria-haspopup="true" aria-expanded="false" aria-current="page">Dự án <svg class="chev" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dropdown" role="menu" aria-label="Sáu bài tập">
+<a href="bai-1.html"><span>01</span><span>Thao tác với tệp tin và thư mục<small>Chương 1 · 0,5</small></span></a>
+<a href="bai-2.html"><span>02</span><span>Tìm kiếm và đánh giá thông tin<small>Chương 2 · 0,75</small></span></a>
+<a href="bai-3.html"><span>03</span><span>Viết Prompt hiệu quả<small>Chương 3 · 0,75</small></span></a>
+<a href="bai-4.html"><span>04</span><span>Công cụ hợp tác trực tuyến<small>Chương 4 · 0,5</small></span></a>
+<a href="bai-5.html"><span>05</span><span>AI tạo sinh hỗ trợ sáng tạo<small>Chương 5 · 1,0</small></span></a>
+<a href="bai-6.html"><span>06</span><span>Sử dụng AI có trách nhiệm<small>Chương 6 · 0,5</small></span></a>
+        </div>
+      </div>
+      <div class="nav-item"><a class="nav-link" href="tong-ket.html">Tổng kết</a></div>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <nav aria-label="Menu di động">
+    <a class="m-link" href="index.html">Giới thiệu</a>
+    <a class="m-link" href="du-an.html">Dự án <small>06 bài tập</small></a>
+    <div class="m-sub">
+      <a href="bai-1.html"><span>01</span>Thao tác với tệp tin và thư mục</a>
+      <a href="bai-2.html"><span>02</span>Tìm kiếm và đánh giá thông tin</a>
+      <a href="bai-3.html"><span>03</span>Viết Prompt hiệu quả</a>
+      <a href="bai-4.html"><span>04</span>Công cụ hợp tác trực tuyến</a>
+      <a href="bai-5.html"><span>05</span>AI tạo sinh hỗ trợ sáng tạo</a>
+      <a href="bai-6.html"><span>06</span>Sử dụng AI có trách nhiệm</a>
+    </div>
+    <a class="m-link" href="tong-ket.html">Tổng kết</a>
+  </nav>
+</div>
+<main id="main">
+<div class="progress-line" aria-hidden="true"></div>
+<section class="page-head page-head--photo">
+  <div class="head-bg"><img src="assets/img/poster.webp" alt=""></div>
+  <span class="head-index" aria-hidden="true">05</span>
+  <div class="wrap">
+    <a class="crumb" href="du-an.html">← Dự án</a>
+    <div class="chap-line" data-head>
+      <span class="chapter">Chương 5 — Sáng tạo nội dung số</span>
+      <span class="pts-badge"><b>1,0</b> điểm</span>
+    </div>
+    <h1 data-head>Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung</h1>
+    <p class="sub" data-head>Thực nghiệm SazMate — SightSinging: dùng máy tính và AI hỗ trợ luyện xướng âm, biến quá trình tập thành một bài thực nghiệm số.</p>
+  </div>
+</section>
+
+<article class="article">
+  <div class="wrap">
+    <section class="article-block">
+      <div class="side"><span class="step">01</span><h2>Mục tiêu bài tập</h2></div>
+      <div class="body">
+<p>Bài tập rèn việc dùng công cụ AI tạo sinh để hỗ trợ sáng tạo nội dung số — từ ý tưởng, luyện tập đến sản phẩm hoàn thiện. Nhóm 2 chọn làm thực nghiệm <strong>SazMate — SightSinging</strong>: một trải nghiệm luyện xướng âm có sự hỗ trợ của công cụ số.</p>
+<ul class="bullets">
+  <li>Biết biến một ý tưởng sáng tạo thành quy trình thực nghiệm có thể làm lại được.</li>
+  <li>Dùng AI để gợi ý nội dung và hướng dẫn, đồng thời giữ vai trò quyết định ở sản phẩm cuối.</li>
+  <li>Trình bày kết quả thực nghiệm rõ ràng, có mục tiêu, quy trình và sản phẩm.</li>
+</ul>
+      </div>
+    </section>
+    <section class="article-block">
+      <div class="side"><span class="step">02</span><h2>Tóm tắt quá trình thực hiện</h2></div>
+      <div class="body">
+<div class="tools"><span class="tool"><b>SazMate — SightSinging</b></span><span class="tool tool--ai"><b>AI tạo sinh</b> · gợi ý nội dung &amp; hướng dẫn</span><span class="tool"><b>Google Docs</b></span><span class="tool"><b>Google Meet</b></span></div>
+<h3>Các bước thực hiện</h3>
+<ol class="steps">
+  <li><strong>Chọn vấn đề:</strong> nhiều bạn học âm nhạc gặp khó khi đọc xướng âm (sight-singing) — đọc một đoạn nhạc chưa luyện và hát đúng cao độ.</li>
+  <li><strong>Xác định cách làm:</strong> nhóm 2 dùng SazMate — SightSinging làm công cụ luyện, thử nghiệm trên một vài đoạn ngắn và ghi lại trải nghiệm.</li>
+  <li><strong>Dùng AI tạo sinh</strong> để gợi ý cách chia đoạn nhạc theo độ khó, mẫu hướng dẫn đọc gam và tiêu chí đánh giá.</li>
+  <li><strong>Thực nghiệm</strong>: mỗi thành viên luyện theo các bước gợi ý và ghi chú điểm vướng.</li>
+  <li><strong>Viết báo cáo thực nghiệm</strong>, chọn lọc và viết lại bằng lời của nhóm, lưu ở dạng tài liệu số.</li>
+</ol>
+<h3>Khó khăn và cách giải quyết</h3>
+<div class="diff">
+  <div class="diff-item"><div class="q">AI gợi ý nội dung quá rộng, không sát trình độ nhóm</div><div class="a">Thu hẹp prompt: đoạn ngắn, gam đơn giản, mục tiêu mỗi buổi chỉ một kỹ năng.</div></div>
+  <div class="diff-item"><div class="q">Thực nghiệm cho kết quả khác nhau giữa các thành viên</div><div class="a">Ghi lại bối cảnh từng người (trình độ đọc nhạc, thời gian luyện) để phần nhận xét công bằng.</div></div>
+  <div class="diff-item"><div class="q">Phần chữ do AI gợi ý có chỗ nghe khô cứng</div><div class="a">Nhóm tự viết lại bằng giọng nói của mình, giữ lại ý tưởng cấu trúc.</div></div>
+</div>
+      </div>
+    </section>
+    <section class="article-block">
+      <div class="side"><span class="step">03</span><h2>Sản phẩm cuối cùng</h2></div>
+      <div class="body">
+<div class="product">
+  <h3>Sản phẩm: Báo cáo thực nghiệm SazMate — SightSinging</h3>
+  <p>Một báo cáo thực nghiệm dạng tài liệu số của nhóm 2, trình bày quá trình luyện xướng âm với sự hỗ trợ của SazMate: mục tiêu, quy trình luyện, những điểm cần chú ý và nhận xét chung.</p>
+  <div class="callout"><span class="tag">Ghi rõ phần AI</span>AI tạo sinh được nhóm dùng để gợi ý khung thực nghiệm và nội dung hướng dẫn; kết quả thực nghiệm và phần nhận xét do cả nhóm thực hiện và tự viết.</div>
+  <div class="product-row">
+    <div class="placeholder-shot"><span class="ph-label">Ảnh chụp</span><span class="ph-title">Sản phẩm SazMate — SightSinging</span><p>Chụp giao diện công cụ hoặc trang sản phẩm thực nghiệm.</p></div>
+    <div class="placeholder-shot"><span class="ph-label">Ảnh chụp</span><span class="ph-title">Báo cáo thực nghiệm của nhóm 2</span><p>Chụp trang đầu hoặc một trang nội dung của báo cáo.</p></div>
+  </div>
+</div>
+      </div>
+    </section>
+  </div>
+</article>
+
+<nav class="exnav" aria-label="Điều hướng giữa các bài">
+  <div class="wrap">
+    <div class="exnav-grid">
+      <a href="bai-4.html"><span class="nav-kicker">← Bài trước</span><span class="nav-title">04 · Công cụ hợp tác trực tuyến</span></a>
+      <a href="bai-6.html"><span class="nav-kicker">Bài tiếp theo →</span><span class="nav-title">06 · Sử dụng AI có trách nhiệm</span></a>
+    </div>
+  </div>
+</nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-name">Trịnh Bá Đức</div>
+        <p class="footer-idline"><b>MSV 2652070007</b> · Lớp <b>K1 BDNCPT</b> · Chuyên ngành Biểu diễn nhạc cụ phương Tây</p>
+        <p class="footer-course">Học phần: Nhập môn Công nghệ số và ứng dụng Trí tuệ nhân tạo (INF2501) · GV: Vũ Việt Hoàng</p>
+        <p class="footer-course">Trường Đại học Sư phạm Nghệ thuật Trung ương — Khoa Giáo dục Đại cương</p>
+      </div>
+      <div class="footer-col">
+        <h4>Trang</h4>
+        <a href="index.html">Giới thiệu</a>
+        <a href="du-an.html">Dự án</a>
+        <a href="tong-ket.html">Tổng kết</a>
+      </div>
+      <div class="footer-col">
+        <h4>Sáu bài tập</h4>
+        <a href="bai-1.html">01 · Thao tác với tệp tin và thư mục</a>
+        <a href="bai-2.html">02 · Tìm kiếm và đánh giá thông tin</a>
+        <a href="bai-3.html">03 · Viết Prompt hiệu quả</a>
+        <a href="bai-4.html">04 · Công cụ hợp tác trực tuyến</a>
+        <a href="bai-5.html">05 · AI tạo sinh hỗ trợ sáng tạo</a>
+        <a href="bai-6.html">06 · Sử dụng AI có trách nhiệm</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span><span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Portfolio học phần INF2501 · <span data-year>2026</span></span>
+      <span>Trịnh Bá Đức · 2652070007 · K1 BDNCPT</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="vi" data-motion="cinematic">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bài 03 — Viết Prompt hiệu quả cho các tác vụ học tập | Trịnh Bá Đức</title>
+  <meta name="description" content="So sánh một prompt ban đầu với một prompt cải tiến cho cùng một việc học tập, và xem AI trả lời khác thế nào.">
+  <meta name="author" content="Trịnh Bá Đức">
+  <meta name="theme-color" content="#030f24">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bài 03 — Viết Prompt hiệu quả cho các tác vụ học tập | Trịnh Bá Đức">
+  <meta property="og:description" content="So sánh một prompt ban đầu với một prompt cải tiến cho cùng một việc học tập, và xem AI trả lời khác thế nào.">
+  <meta property="og:locale" content="vi_VN">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+  
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua phần đầu trang</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Trang chủ — Trịnh Bá Đức">
+      <span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span><span class="brand-name">Trịnh Bá Đức</span><span class="brand-id">2652070007 · K1 BDNCPT</span></span>
+    </a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <div class="nav-item"><a class="nav-link" href="index.html">Giới thiệu</a></div>
+      <div class="nav-item has-drop">
+        <a class="nav-link" href="du-an.html" aria-haspopup="true" aria-expanded="false" aria-current="page">Dự án <svg class="chev" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dropdown" role="menu" aria-label="Sáu bài tập">
+<a href="bai-1.html"><span>01</span><span>Thao tác với tệp tin và thư mục<small>Chương 1 · 0,5</small></span></a>
+<a href="bai-2.html"><span>02</span><span>Tìm kiếm và đánh giá thông tin<small>Chương 2 · 0,75</small></span></a>
+<a href="bai-3.html"><span>03</span><span>Viết Prompt hiệu quả<small>Chương 3 · 0,75</small></span></a>
+<a href="bai-4.html"><span>04</span><span>Công cụ hợp tác trực tuyến<small>Chương 4 · 0,5</small></span></a>
+<a href="bai-5.html"><span>05</span><span>AI tạo sinh hỗ trợ sáng tạo<small>Chương 5 · 1,0</small></span></a>
+<a href="bai-6.html"><span>06</span><span>Sử dụng AI có trách nhiệm<small>Chương 6 · 0,5</small></span></a>
+        </div>
+      </div>
+      <div class="nav-item"><a class="nav-link" href="tong-ket.html">Tổng kết</a></div>
+    </nav>
+    <button class="nav-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <nav aria-label="Menu di động">
+    <a class="m-link" href="index.html">Giới thiệu</a>
+    <a class="m-link" href="du-an.html">Dự án <small>06 bài tập</small></a>
+    <div class="m-sub">
+      <a href="bai-1.html"><span>01</span>Thao tác với tệp tin và thư mục</a>
+      <a href="bai-2.html"><span>02</span>Tìm kiếm và đánh giá thông tin</a>
+      <a href="bai-3.html"><span>03</span>Viết Prompt hiệu quả</a>
+      <a href="bai-4.html"><span>04</span>Công cụ hợp tác trực tuyến</a>
+      <a href="bai-5.html"><span>05</span>AI tạo sinh hỗ trợ sáng tạo</a>
+      <a href="bai-6.html"><span>06</span>Sử dụng AI có trách nhiệm</a>
+    </div>
+    <a class="m-link" href="tong-ket.html">Tổng kết</a>
+  </nav>
+</div>
+<main id="main">
+<div class="progress-line" aria-hidden="true"></div>
+<section class="page-head page-head--plain">
+  
+  <span class="head-index" aria-hidden="true">03</span>
+  <div class="wrap">
+    <a class="crumb" href="du-an.html">← Dự án</a>
+    <div class="chap-line" data-head>
+      <span class="chapter">Chương 3 — Tổng quan về trí tuệ nhân tạo</span>
+      <span class="pts-badge"><b>0,75</b> điểm</span>
+    </div>
+    <h1 data-head>Viết Prompt hiệu quả cho các tác vụ học tập</h1>
+    <p class="sub" data-head>So sánh một prompt ban đầu với một prompt cải tiến cho cùng một việc học tập, và xem AI trả lời khác thế nào.</p>
+  </div>
+</section>
+
+<article class="article">
+  <div class="wrap">
+    <section class="article-block">
+      <div class="side"><span class="step">01</span><h2>Mục tiêu bài tập</h2></div>
+      <div class="body">
+<p>Bài tập rèn kỹ năng viết câu lệnh (prompt) rõ ràng, có bối cảnh và có định dạng đầu ra mong muốn — để AI trở thành công cụ hỗ trợ hiệu quả cho việc học.</p>
+<ul class="bullets">
+  <li>Nhận diện vì sao một prompt chung chung cho kết quả chung chung.</li>
+  <li>Áp dụng cấu trúc: vai trò — bối cảnh — nhiệm vụ — định dạng đầu ra — tiêu chí.</li>
+  <li>Biết điều chỉnh prompt khi câu trả lời chưa đúng trọng tâm.</li>
+</ul>
+      </div>
+    </section>
+    <section class="article-block">
+      <div class="side"><span class="step">02</span><h2>Tóm tắt quá trình thực hiện</h2></div>
+      <div class="body">
+<div class="tools"><span class="tool tool--ai"><b>ChatGPT</b> · viết và thử prompt</span><span class="tool tool--ai"><b>Gemini</b> · đối chiếu kết quả</span></div>
+<h3>Các bước thực hiện</h3>
+<ol class="steps">
+  <li><strong>Chọn tác vụ:</strong> chuẩn bị dàn ý cho một bài thuyết trình ngắn “Lợi ích của việc học chơi một nhạc cụ đối với sinh viên”.</li>
+  <li><strong>Viết prompt ban đầu</strong> theo phản xạ — ngắn, chung chung — và lưu kết quả.</li>
+  <li><strong>Viết lại prompt</strong> theo cấu trúc 5 phần, nêu rõ người nghe là sinh viên, thời lượng 5 phút, cần ví dụ từ nhạc cụ.</li>
+  <li><strong>Chạy cả hai trên ChatGPT</strong> (và thử lại một phần trên Gemini) để so sánh.</li>
+  <li><strong>So sánh, ghi chú</strong> vì sao prompt cải tiến cho kết quả dùng được hơn, rồi tự viết lại dàn ý cuối cùng.</li>
+</ol>
+<h3>Khó khăn và cách giải quyết</h3>
+<div class="diff">
+  <div class="diff-item"><div class="q">Kết quả đầu tiên chung chung, dàn ý kiểu “lợi ích sức khỏe, lợi ích tinh thần…”</div><div class="a">Bổ sung bối cảnh và giới hạn: người nghe là sinh viên, độ dài 5 phút, cần ví dụ âm nhạc cụ thể.</div></div>
+  <div class="diff-item"><div class="q">AI trả lời quá dài, khó đưa vào slide</div><div class="a">Thêm yêu cầu định dạng: “mỗi ý tối đa 1 dòng, kèm gợi ý hình ảnh cho slide”.</div></div>
+  <div class="diff-item"><div class="q">Thông tin nghe hợp lý nhưng không rõ nguồn</div><div class="a">Tự kiểm chứng bằng nguồn học thuật đã tìm ở Bài 02 trước khi dùng.</div></div>
+</div>
+      </div>
+    </section>
+    <section class="article-block">
+      <div class="side"><span class="step">03</span><h2>Sản phẩm cuối cùng</h2></div>
+      <div class="body">
+<div class="product">
+  <h3>Prompt ban đầu vs. Prompt cải tiến</h3>
+  <div class="prompt-compare">
+    <div class="prompt-col prompt-col--before">
+      <span class="ph-label">Prompt ban đầu</span>
+      <p class="prompt-text">“viết dàn ý thuyết trình về lợi ích học nhạc cụ”</p>
+      <p class="prompt-result"><b>Kết quả:</b> dàn ý chung, vài gạch đầu dòng không phân biệt người nghe, không có ví dụ, không theo giới hạn thời lượng.</p>
+    </div>
+    <div class="prompt-col prompt-col--after">
+      <span class="ph-label">Prompt cải tiến</span>
+      <p class="prompt-text">“Bạn là giảng viên âm nhạc hướng dẫn sinh viên năm nhất. Tôi cần một dàn ý thuyết trình 5 phút cho sinh viên không chuyên về âm nhạc, chủ đề ‘Lợi ích của việc học chơi một nhạc cụ đối với sinh viên’. Yêu cầu: 3 luận điểm chính, mỗi luận điểm kèm 1 ví dụ âm nhạc cụ thể (ưu tiên trống, guitar), dành 20% thời lượng cho phần mở đầu gây chú ý và 10% cho kết luận. Định dạng: đánh số từng phần, mỗi ý tối đa 2 dòng, thêm gợi ý hình ảnh cho từng phần. Viết bằng tiếng Việt.”</p>
+      <p class="prompt-result"><b>Kết quả:</b> dàn ý đúng thời lượng, có mở đầu gây chú ý, 3 luận điểm rõ ràng kèm ví dụ nhạc cụ, có gợi ý hình ảnh cho từng phần.</p>
+    </div>
+  </div>
+
+  <h3>Vì sao prompt cải tiến tốt hơn</h3>
+  <div class="table-wrap"><table class="data">
+    <thead><tr><th>Yếu tố</th><th>Trong prompt cải tiến</th></tr></thead>
+    <tbody>
+      <tr><td>Vai trò</td><td>“Bạn là giảng viên âm nhạc…” — lái AI vào đúng góc nhìn</td></tr>
+      <tr><td>Bối cảnh / người nghe</td><td>sinh viên năm nhất, không chuyên âm nhạc</td></tr>
+      <tr><td>Nhiệm vụ + giới hạn</td><td>thuyết trình 5 phút, 3 luận điểm, 20% mở đầu, 10% kết luận</td></tr>
+      <tr><td>Định dạng đầu ra</td><td>đánh số, mỗi ý tối đa 2 dòng, kèm gợi ý hình ảnh</td></tr>
+      <tr><td>Tiêu chí nội dung</td><td>có ví dụ nhạc cụ cụ thể, ưu tiên trống và guitar</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Dàn ý cuối cùng (mình tự viết lại sau khi tham khảo AI)</h3>
+  <ol class="steps">
+    <li><strong>Mở đầu:</strong> 20 giây gõ một nhịp đơn giản trên bàn — cái mà bộ gõ điện tử làm được còn giọng nói thì không.</li>
+    <li><strong>Rèn sự tập trung và kỷ luật:</strong> luyện một câu trống cần lặp lại và ghi lại tiến bộ; liên hệ với việc học các môn khác.</li>
+    <li><strong>Học cách làm việc nhóm:</strong> chơi band đòi hỏi nghe, vào đúng nhịp và nhường chỗ cho người khác — kỹ năng dùng được ở lớp học nhóm.</li>
+    <li><strong>Một cách giải toả và tự tin:</strong> biểu diễn trước người khác là một bài tập chịu áp lực rất tốt.</li>
+    <li><strong>Kết luận:</strong> học nhạc cụ không phải để thành nghệ sĩ, mà để có thêm một cách học và sống.</li>
+  </ol>
+
+  <div class="product-row">
+    <div class="placeholder-shot"><span class="ph-label">Ảnh chụp</span><span class="ph-title">Kết quả từ ChatGPT — prompt ban đầu</span><p>Chụp màn hình câu trả lời cho prompt ngắn.</p></div>
+    <div class="placeholder-shot"><span class="ph-label">Ảnh chụp</span><span class="ph-title">Kết quả từ ChatGPT — prompt cải tiến</span><p>Chụp màn hình câu trả lời cho prompt dài, thấy được dàn ý chi tiết.</p></div>
+  </div>
+</div>
+      </div>
+    </section>
+  </div>
+</article>
+
+<nav class="exnav" aria-label="Điều hướng giữa các bài">
+  <div class="wrap">
+    <div class="exnav-grid">
+      <a href="bai-2.html"><span class="nav-kicker">← Bài trước</span><span class="nav-title">02 · Tìm kiếm và đánh giá thông tin</span></a>
+      <a href="bai-4.html"><span class="nav-kicker">Bài tiếp theo →</span><span class="nav-title">04 · Công cụ hợp tác trực tuyến</span></a>
+    </div>
+  </div>
+</nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-name">Trịnh Bá Đức</div>
+        <p class="footer-idline"><b>MSV 2652070007</b> · Lớp <b>K1 BDNCPT</b> · Chuyên ngành Biểu diễn nhạc cụ phương Tây</p>
+        <p class="footer-course">Học phần: Nhập môn Công nghệ số và ứng dụng Trí tuệ nhân tạo (INF2501) · GV: Vũ Việt Hoàng</p>
+        <p class="footer-course">Trường Đại học Sư phạm Nghệ thuật Trung ương — Khoa Giáo dục Đại cương</p>
+      </div>
+      <div class="footer-col">
+        <h4>Trang</h4>
+        <a href="index.html">Giới thiệu</a>
+        <a href="du-an.html">Dự án</a>
+        <a href="tong-ket.html">Tổng kết</a>
+      </div>
+      <div class="footer-col">
+        <h4>Sáu bài tập</h4>
+        <a href="bai-1.html">01 · Thao tác với tệp tin và thư mục</a>
+        <a href="bai-2.html">02 · Tìm kiếm và đánh giá thông tin</a>
+        <a href="bai-3.html">03 · Viết Prompt hiệu quả</a>
+        <a href="bai-4.html">04 · Công cụ hợp tác trực tuyến</a>
+        <a href="bai-5.html">05 · AI tạo sinh hỗ trợ sáng tạo</a>
+        <a href="bai-6.html">06 · Sử dụng AI có trách nhiệm</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span><span class="beat" aria-hidden="true"><i></i><i></i><i></i><i></i></span> Portfolio học phần INF2501 · <span data-year>2026</span></span>
+      <span>Trịnh Bá Đức · 2652070007 · K1 BDNCPT</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
