@@ -491,6 +491,16 @@ pre.tree::selection { background: var(--spark); }
 .prompt-result { font-size: .92rem; color: var(--muted); }
 .prompt-result b { color: var(--ink); font-weight: 600; }
 
+.infographic-shot img { aspect-ratio: 3 / 4; object-fit: cover; object-position: top; }
+.report-pages { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.report-pages a { display: block; border: 1px solid var(--line); background: #fff; padding: 5px; border-radius: var(--radius); transition: transform var(--dur-2, 320ms) var(--ease-out), border-color var(--dur-1, 160ms) var(--ease-out); }
+.report-pages a:hover { transform: translateY(-3px); border-color: var(--spark-dark); }
+.report-pages img { width: 100%; aspect-ratio: 210 / 297; object-fit: cover; object-position: top; }
+.report-actions { display: flex; flex-wrap: wrap; gap: 10px; padding: 4px 0; }
+@media (max-width: 760px) {
+  .report-pages { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
 .set-row .desc { display: block; color: var(--muted); font-size: .92rem; line-height: 1.5; margin-top: 6px; max-width: 58ch; transition: color var(--dur-2, 320ms) var(--ease-out); }
 .set-row:hover .desc, .set-row:focus-visible .desc { color: #b9c7dd; }
 .article-block .body .product > * + * { margin-top: 1.3em; }
