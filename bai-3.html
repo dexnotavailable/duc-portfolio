@@ -4,17 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bài 03 — Viết Prompt hiệu quả cho các tác vụ học tập | Trịnh Bá Đức</title>
-  <meta name="description" content="So sánh một prompt ban đầu với một prompt cải tiến cho cùng một việc học tập, và xem AI trả lời khác thế nào.">
+  <meta name="description" content="So sánh prompt ban đầu với prompt cải tiến.">
   <meta name="author" content="Trịnh Bá Đức">
   <meta name="theme-color" content="#030f24">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Bài 03 — Viết Prompt hiệu quả cho các tác vụ học tập | Trịnh Bá Đức">
-  <meta property="og:description" content="So sánh một prompt ban đầu với một prompt cải tiến cho cùng một việc học tập, và xem AI trả lời khác thế nào.">
+  <meta property="og:description" content="So sánh prompt ban đầu với prompt cải tiến.">
   <meta property="og:locale" content="vi_VN">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/site.css">
   <script>document.documentElement.classList.add('js');</script>
-  
 </head>
 <body>
 <a class="skip-link" href="#main">Bỏ qua phần đầu trang</a>
@@ -31,7 +30,7 @@
         <div class="dropdown" role="menu" aria-label="Sáu bài tập">
 <a href="bai-1.html"><span>01</span><span>Thao tác với tệp tin và thư mục<small>Chương 1 · 0,5</small></span></a>
 <a href="bai-2.html"><span>02</span><span>Tìm kiếm và đánh giá thông tin<small>Chương 2 · 0,75</small></span></a>
-<a href="bai-3.html"><span>03</span><span>Viết Prompt hiệu quả<small>Chương 3 · 0,75</small></span></a>
+<a href="bai-3.html"><span>03</span><span>Viết prompt hiệu quả<small>Chương 3 · 0,75</small></span></a>
 <a href="bai-4.html"><span>04</span><span>Công cụ hợp tác trực tuyến<small>Chương 4 · 0,5</small></span></a>
 <a href="bai-5.html"><span>05</span><span>AI tạo sinh hỗ trợ sáng tạo<small>Chương 5 · 1,0</small></span></a>
 <a href="bai-6.html"><span>06</span><span>Sử dụng AI có trách nhiệm<small>Chương 6 · 0,5</small></span></a>
@@ -49,7 +48,7 @@
     <div class="m-sub">
       <a href="bai-1.html"><span>01</span>Thao tác với tệp tin và thư mục</a>
       <a href="bai-2.html"><span>02</span>Tìm kiếm và đánh giá thông tin</a>
-      <a href="bai-3.html"><span>03</span>Viết Prompt hiệu quả</a>
+      <a href="bai-3.html"><span>03</span>Viết prompt hiệu quả</a>
       <a href="bai-4.html"><span>04</span>Công cụ hợp tác trực tuyến</a>
       <a href="bai-5.html"><span>05</span>AI tạo sinh hỗ trợ sáng tạo</a>
       <a href="bai-6.html"><span>06</span>Sử dụng AI có trách nhiệm</a>
@@ -69,7 +68,7 @@
       <span class="pts-badge"><b>0,75</b> điểm</span>
     </div>
     <h1 data-head>Viết Prompt hiệu quả cho các tác vụ học tập</h1>
-    <p class="sub" data-head>So sánh một prompt ban đầu với một prompt cải tiến cho cùng một việc học tập, và xem AI trả lời khác thế nào.</p>
+    <p class="sub" data-head>So sánh prompt ban đầu với prompt cải tiến.</p>
   </div>
 </section>
 
@@ -78,11 +77,11 @@
     <section class="article-block">
       <div class="side"><span class="step">01</span><h2>Mục tiêu bài tập</h2></div>
       <div class="body">
-<p>Bài tập rèn kỹ năng viết câu lệnh (prompt) rõ ràng, có bối cảnh và có định dạng đầu ra mong muốn — để AI trở thành công cụ hỗ trợ hiệu quả cho việc học.</p>
+<p>Bài tập rèn kỹ năng viết câu lệnh (prompt) rõ ràng, có bối cảnh và có định dạng đầu ra mong muốn — để AI trả lời đúng việc.</p>
 <ul class="bullets">
-  <li>Nhận diện vì sao một prompt chung chung cho kết quả chung chung.</li>
+  <li>Thấy vì sao prompt chung chung cho câu trả lời chung chung.</li>
   <li>Áp dụng cấu trúc: vai trò — bối cảnh — nhiệm vụ — định dạng đầu ra — tiêu chí.</li>
-  <li>Biết điều chỉnh prompt khi câu trả lời chưa đúng trọng tâm.</li>
+  <li>Biết sửa prompt khi câu trả lời chưa đúng trọng tâm.</li>
 </ul>
       </div>
     </section>
@@ -92,17 +91,17 @@
 <div class="tools"><span class="tool tool--ai"><b>ChatGPT</b> · viết và thử prompt</span><span class="tool tool--ai"><b>Gemini</b> · đối chiếu kết quả</span></div>
 <h3>Các bước thực hiện</h3>
 <ol class="steps">
-  <li><strong>Chọn tác vụ:</strong> chuẩn bị dàn ý cho một bài thuyết trình ngắn “Lợi ích của việc học chơi một nhạc cụ đối với sinh viên”.</li>
-  <li><strong>Viết prompt ban đầu</strong> theo phản xạ — ngắn, chung chung — và lưu kết quả.</li>
-  <li><strong>Viết lại prompt</strong> theo cấu trúc 5 phần, nêu rõ người nghe là sinh viên, thời lượng 5 phút, cần ví dụ từ nhạc cụ.</li>
-  <li><strong>Chạy cả hai trên ChatGPT</strong> (và thử lại một phần trên Gemini) để so sánh.</li>
-  <li><strong>So sánh, ghi chú</strong> vì sao prompt cải tiến cho kết quả dùng được hơn, rồi tự viết lại dàn ý cuối cùng.</li>
+  <li>Chọn tác vụ: dàn ý cho bài thuyết trình ngắn “Lợi ích của việc học chơi một nhạc cụ đối với sinh viên”.</li>
+  <li>Viết prompt ban đầu theo phản xạ — ngắn, chung chung — rồi lưu kết quả.</li>
+  <li>Viết lại prompt theo cấu trúc 5 phần: nêu người nghe, thời lượng 5 phút, cần ví dụ âm nhạc.</li>
+  <li>Chạy cả hai trên ChatGPT, thử lại một phần trên Gemini để so sánh.</li>
+  <li>So sánh, ghi chú vì sao prompt cải tiến dùng được hơn, rồi tự viết lại dàn ý cuối cùng.</li>
 </ol>
 <h3>Khó khăn và cách giải quyết</h3>
 <div class="diff">
-  <div class="diff-item"><div class="q">Kết quả đầu tiên chung chung, dàn ý kiểu “lợi ích sức khỏe, lợi ích tinh thần…”</div><div class="a">Bổ sung bối cảnh và giới hạn: người nghe là sinh viên, độ dài 5 phút, cần ví dụ âm nhạc cụ thể.</div></div>
-  <div class="diff-item"><div class="q">AI trả lời quá dài, khó đưa vào slide</div><div class="a">Thêm yêu cầu định dạng: “mỗi ý tối đa 1 dòng, kèm gợi ý hình ảnh cho slide”.</div></div>
-  <div class="diff-item"><div class="q">Thông tin nghe hợp lý nhưng không rõ nguồn</div><div class="a">Tự kiểm chứng bằng nguồn học thuật đã tìm ở Bài 02 trước khi dùng.</div></div>
+  <div class="diff-item"><div class="q">Kết quả đầu tiên chung chung, dàn ý kiểu “lợi ích sức khỏe, lợi ích tinh thần…”</div><div class="a">Thêm bối cảnh và giới hạn: người nghe là sinh viên, dài 5 phút, cần ví dụ âm nhạc cụ thể.</div></div>
+  <div class="diff-item"><div class="q">AI trả lời quá dài, khó đưa vào slide</div><div class="a">Yêu cầu định dạng: “mỗi ý tối đa 1 dòng, kèm gợi ý hình ảnh cho slide”.</div></div>
+  <div class="diff-item"><div class="q">Thông tin nghe hợp lý nhưng không rõ nguồn</div><div class="a">Tự kiểm chứng bằng nguồn học thuật ở Bài 2 trước khi dùng.</div></div>
 </div>
       </div>
     </section>
@@ -110,16 +109,16 @@
       <div class="side"><span class="step">03</span><h2>Sản phẩm cuối cùng</h2></div>
       <div class="body">
 <div class="product">
-  <h3>Prompt ban đầu vs. Prompt cải tiến</h3>
+  <h3>Prompt ban đầu và prompt cải tiến</h3>
   <div class="prompt-compare">
     <div class="prompt-col prompt-col--before">
       <span class="ph-label">Prompt ban đầu</span>
       <p class="prompt-text">“viết dàn ý thuyết trình về lợi ích học nhạc cụ”</p>
-      <p class="prompt-result"><b>Kết quả:</b> dàn ý chung, vài gạch đầu dòng không phân biệt người nghe, không có ví dụ, không theo giới hạn thời lượng.</p>
+      <p class="prompt-result"><b>Kết quả:</b> dàn ý chung, vài gạch đầu dòng, không rõ người nghe, không ví dụ, không có giới hạn thời lượng.</p>
     </div>
     <div class="prompt-col prompt-col--after">
       <span class="ph-label">Prompt cải tiến</span>
-      <p class="prompt-text">“Bạn là giảng viên âm nhạc hướng dẫn sinh viên năm nhất. Tôi cần một dàn ý thuyết trình 5 phút cho sinh viên không chuyên về âm nhạc, chủ đề ‘Lợi ích của việc học chơi một nhạc cụ đối với sinh viên’. Yêu cầu: 3 luận điểm chính, mỗi luận điểm kèm 1 ví dụ âm nhạc cụ thể (ưu tiên trống, guitar), dành 20% thời lượng cho phần mở đầu gây chú ý và 10% cho kết luận. Định dạng: đánh số từng phần, mỗi ý tối đa 2 dòng, thêm gợi ý hình ảnh cho từng phần. Viết bằng tiếng Việt.”</p>
+      <p class="prompt-text">“Bạn là giảng viên âm nhạc hướng dẫn sinh viên năm nhất. Tôi cần dàn ý thuyết trình 5 phút cho sinh viên không chuyên về âm nhạc, chủ đề ‘Lợi ích của việc học chơi một nhạc cụ đối với sinh viên’. Yêu cầu: 3 luận điểm chính, mỗi luận điểm kèm 1 ví dụ âm nhạc cụ thể (ưu tiên trống, guitar), dành 20% thời lượng cho phần mở đầu gây chú ý và 10% cho kết luận. Định dạng: đánh số từng phần, mỗi ý tối đa 2 dòng, thêm gợi ý hình ảnh cho từng phần. Viết bằng tiếng Việt.”</p>
       <p class="prompt-result"><b>Kết quả:</b> dàn ý đúng thời lượng, có mở đầu gây chú ý, 3 luận điểm rõ ràng kèm ví dụ nhạc cụ, có gợi ý hình ảnh cho từng phần.</p>
     </div>
   </div>
@@ -129,8 +128,8 @@
     <thead><tr><th>Yếu tố</th><th>Trong prompt cải tiến</th></tr></thead>
     <tbody>
       <tr><td>Vai trò</td><td>“Bạn là giảng viên âm nhạc…” — lái AI vào đúng góc nhìn</td></tr>
-      <tr><td>Bối cảnh / người nghe</td><td>sinh viên năm nhất, không chuyên âm nhạc</td></tr>
-      <tr><td>Nhiệm vụ + giới hạn</td><td>thuyết trình 5 phút, 3 luận điểm, 20% mở đầu, 10% kết luận</td></tr>
+      <tr><td>Bối cảnh, người nghe</td><td>sinh viên năm nhất, không chuyên âm nhạc</td></tr>
+      <tr><td>Nhiệm vụ và giới hạn</td><td>thuyết trình 5 phút, 3 luận điểm, 20% mở đầu, 10% kết luận</td></tr>
       <tr><td>Định dạng đầu ra</td><td>đánh số, mỗi ý tối đa 2 dòng, kèm gợi ý hình ảnh</td></tr>
       <tr><td>Tiêu chí nội dung</td><td>có ví dụ nhạc cụ cụ thể, ưu tiên trống và guitar</td></tr>
     </tbody>
@@ -138,16 +137,16 @@
 
   <h3>Dàn ý cuối cùng (mình tự viết lại sau khi tham khảo AI)</h3>
   <ol class="steps">
-    <li><strong>Mở đầu:</strong> 20 giây gõ một nhịp đơn giản trên bàn — cái mà bộ gõ điện tử làm được còn giọng nói thì không.</li>
-    <li><strong>Rèn sự tập trung và kỷ luật:</strong> luyện một câu trống cần lặp lại và ghi lại tiến bộ; liên hệ với việc học các môn khác.</li>
-    <li><strong>Học cách làm việc nhóm:</strong> chơi band đòi hỏi nghe, vào đúng nhịp và nhường chỗ cho người khác — kỹ năng dùng được ở lớp học nhóm.</li>
-    <li><strong>Một cách giải toả và tự tin:</strong> biểu diễn trước người khác là một bài tập chịu áp lực rất tốt.</li>
+    <li><strong>Mở đầu:</strong> gõ 20 giây một nhịp đơn giản trên bàn — điều bộ gõ điện tử làm được còn giọng nói thì không.</li>
+    <li><strong>Tập trung và kỷ luật:</strong> luyện một câu trống cần lặp lại và ghi lại tiến bộ; liên hệ với việc học các môn khác.</li>
+    <li><strong>Làm việc nhóm:</strong> chơi band đòi hỏi nghe, vào đúng nhịp và nhường chỗ cho người khác.</li>
+    <li><strong>Giải toả và tự tin:</strong> biểu diễn trước người khác là một bài tập chịu áp lực rất tốt.</li>
     <li><strong>Kết luận:</strong> học nhạc cụ không phải để thành nghệ sĩ, mà để có thêm một cách học và sống.</li>
   </ol>
 
   <div class="product-row">
-    <div class="placeholder-shot"><span class="ph-label">Ảnh chụp</span><span class="ph-title">Kết quả từ ChatGPT — prompt ban đầu</span><p>Chụp màn hình câu trả lời cho prompt ngắn.</p></div>
-    <div class="placeholder-shot"><span class="ph-label">Ảnh chụp</span><span class="ph-title">Kết quả từ ChatGPT — prompt cải tiến</span><p>Chụp màn hình câu trả lời cho prompt dài, thấy được dàn ý chi tiết.</p></div>
+    <div class="placeholder-shot"><span class="ph-label">Ảnh chụp</span><span class="ph-title">ChatGPT — prompt ban đầu</span><p>Chụp màn hình câu trả lời cho prompt ngắn.</p></div>
+    <div class="placeholder-shot"><span class="ph-label">Ảnh chụp</span><span class="ph-title">ChatGPT — prompt cải tiến</span><p>Chụp màn hình câu trả lời cho prompt dài, thấy được dàn ý chi tiết.</p></div>
   </div>
 </div>
       </div>
@@ -183,7 +182,7 @@
         <h4>Sáu bài tập</h4>
         <a href="bai-1.html">01 · Thao tác với tệp tin và thư mục</a>
         <a href="bai-2.html">02 · Tìm kiếm và đánh giá thông tin</a>
-        <a href="bai-3.html">03 · Viết Prompt hiệu quả</a>
+        <a href="bai-3.html">03 · Viết prompt hiệu quả</a>
         <a href="bai-4.html">04 · Công cụ hợp tác trực tuyến</a>
         <a href="bai-5.html">05 · AI tạo sinh hỗ trợ sáng tạo</a>
         <a href="bai-6.html">06 · Sử dụng AI có trách nhiệm</a>
